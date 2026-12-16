@@ -1,0 +1,127 @@
+<!-- Slug: /blog/moving-to-ireland-from-uk/ | new 16 Dec 2026 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Moving to Ireland from the UK: A Practical Guide", "description": "Moving to Ireland from the UK? No visa needed, but your furniture needs a customs form and pets need a health certificate. Full checklist. Get a free quote.", "author": {"@type": "Organization", "name": "K1 Removals"}, "publisher": {"@type": "Organization", "name": "K1 Removals", "url": "https://www.k1removals.com/"}, "mainEntityOfPage": "https://www.k1removals.com/blog/moving-to-ireland-from-uk/", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://www.k1removals.com/wp-content/uploads/2026/12/k1-removals-banner-removals-to-ireland.jpg", "inLanguage": "en-GB"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a visa to move to Ireland from the UK?", "acceptedAnswer": {"@type": "Answer", "text": "No. British citizens can live, work and study in Ireland without a visa or work permit under the Common Travel Area. Family members who aren't British or Irish citizens may need to apply."}}, {"@type": "Question", "name": "Do I pay customs duty on my furniture when moving to Ireland?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not, if you qualify for Transfer of Residence relief. You must have lived outside the EU for 12 months, owned the goods for six months and send form C&E 1076 to Revenue before the goods arrive."}}, {"@type": "Question", "name": "How far ahead should I plan a move to Ireland?", "acceptedAnswer": {"@type": "Answer", "text": "Start around three months out. That gives time for a survey, the pet rules and the customs form, which Revenue wants two weeks before your goods arrive."}}, {"@type": "Question", "name": "Can I take my dog from England to Ireland?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your dog needs a microchip, a rabies vaccination, a 21-day wait, an animal health certificate and a tapeworm treatment given 24 hours to 5 days before arrival."}}, {"@type": "Question", "name": "Can I bring my UK car to Ireland?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but it must be registered in Ireland. You may not pay VRT if you've owned and used it for six months and bring it within 12 months of moving."}}, {"@type": "Question", "name": "Can K1 Removals help me move to Ireland?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We arrange removals to Ireland from London and across the UK, from the free survey to delivery, working with a specialist UK to Ireland removals partner for the crossing. We'll explain the customs form and help with the inventory."}}]}]}</script>
+<p>Moving to Ireland from the UK is simpler than moving almost anywhere else abroad. British citizens can live, work and study in Ireland without a visa or a work permit, thanks to the Common Travel Area. What has changed since Brexit is your stuff: furniture going from Great Britain to the Republic of Ireland now counts as an import, so it needs a customs form, and pets need a health certificate.</p>
+<p>So the hard part isn't permission to live there. It's the paperwork for your belongings, your car and your pets, and getting the timing right. You probably already know Ireland feels close, with the same language, short flights and ferries every day. This guide covers what still needs doing, in the order you'll need to do it: your rights, customs relief for household goods, cars and pets, how to move your furniture, a week-by-week checklist and your first weeks in Ireland.</p>
+<p>K1 Removals arranges removals to Ireland from London and the rest of the UK, so we've written the moving part in detail. The rules below come from Revenue, Ireland's tax and customs service, and from GOV.UK. They change, so check the official page before you act.</p>
+<blockquote>
+<p><strong>Key Takeaways</strong>
+- British citizens don't need a visa or work permit to live in Ireland, under the Common Travel Area.
+- Household goods from Great Britain can usually enter duty-free under Transfer of Residence relief if you've lived outside the EU for 12 months and owned the goods for six.
+- Email form C&amp;E 1076 (Rev 2) to Revenue two weeks before your goods arrive, and ask for a Pre-Boarding Notification (PBN) ID if they travel by freight ferry.
+- Dogs and cats need a microchip, a rabies jab, a 21-day wait and an animal health certificate. Dogs also need a tapeworm treatment 24 hours to 5 days before arrival.
+- Once you're resident, you must swap your UK driving licence for an Irish one.</p>
+</blockquote>
+<p>Planning your move? <a href="https://www.k1removals.com/removals-london-to-ireland/">Get a free quote for removals to Ireland</a> and we'll arrange a survey, in person or by video.</p>
+<h2>Can You Move to Ireland from the UK?</h2>
+<p>Yes. Under the Common Travel Area, British and Irish citizens can live, work and study in each other's countries. You don't need a visa, a residence permit or a work permit. GOV.UK's guide to <a target="_blank" rel="noopener" href="https://www.gov.uk/guidance/living-in-ireland">living in Ireland</a> confirms this, and it also notes that Ireland recognises dual citizenship with the UK.</p>
+<p>There are a few things the Common Travel Area doesn't change. Ireland is in the EU but not in the Schengen area, so carry your passport when you travel on from Ireland into Europe. Some employers may ask for a UK police certificate or Garda vetting. And family members who aren't British or Irish citizens follow different rules, so check their route before you set a date.</p>
+<h3>What Brexit changed, and what it didn't</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Before Brexit</th>
+<th>Now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Right to live and work</td>
+<td>Free, under the Common Travel Area</td>
+<td>Still free, no visa or work permit</td>
+</tr>
+<tr>
+<td>Household goods from Great Britain</td>
+<td>Moved within the EU</td>
+<td>Imported: TOR relief and form C&amp;E 1076</td>
+</tr>
+<tr>
+<td>Pet travel document</td>
+<td>Pet passport</td>
+<td>Animal health certificate (GB pet passports not accepted)</td>
+</tr>
+<tr>
+<td>Ferry with your goods</td>
+<td>No customs step</td>
+<td>PBN ID needed for the freight channel</td>
+</tr>
+</tbody>
+</table>
+<h2>Moving Your Belongings to Ireland from the UK</h2>
+<p>This is where moving to Ireland from the UK changed most after Brexit. Goods going from Great Britain to the Republic of Ireland now cross an EU customs border. If you're moving your home, though, you can usually bring your belongings in without customs duty or VAT under <strong>Transfer of Residence (TOR) relief</strong>.</p>
+<h3>The conditions for TOR relief</h3>
+<p><a target="_blank" rel="noopener" href="https://www.revenue.ie/en/customs/individuals/transfer-residence/rules.aspx">Revenue's TOR rules</a> say:</p>
+<ul>
+<li>You've lived outside the EU, for example in the UK, for at least 12 continuous months.</li>
+<li>You've owned and used the goods for at least six months, and tax was paid on them where you bought them.</li>
+<li>The goods arrive within six months before, or 12 months after, the date you move to Ireland.</li>
+<li>You don't sell, hire out, lend or otherwise dispose of the goods within 12 months.</li>
+</ul>
+<h3>The form and the timing</h3>
+<p>You, or your removals company, email the <strong>Declaration form C&amp;E 1076 (Rev 2)</strong> and your supporting documents to Revenue's TOR address for the port or airport where the goods will arrive. Do it two weeks before they get there. Clothes and toiletries can be listed simply as personal belongings, but items of value need an estimated value.</p>
+<p>If your goods cross from Great Britain by ferry through the freight channel, you also need a <strong>Pre-Boarding Notification (PBN) ID</strong> before check-in. Ask for it in the same email. Revenue may want to examine your goods, either at the port or at your new home.</p>
+<p>Supporting documents prove three things: that you lived in the UK, that you're moving to Ireland and that the goods are yours. Think tenancy or sale papers, payslips or a P45, an Irish lease or job contract, and receipts for valuable items.</p>
+<p>Here's an example. Priya and Tom are moving from a two-bedroom flat in Hounslow to a house near Galway. They send their C&amp;E 1076 to the Rosslare TOR inbox 16 days before the ferry, with a copy of their Irish lease and Tom's new contract, and they request the PBN at the same time. The inventory they send matches the box numbers on the vehicle, so nobody has to guess what "box 14" means.</p>
+<p>Want help with the inventory? Our <a href="https://www.k1removals.com/removals/packing-services/">packing services</a> include a numbered list of every box.</p>
+<h2>Bringing Your Car, Pets and Driving Licence</h2>
+<h3>Your car</h3>
+<p>A car you bring must be registered in Ireland. It may be exempt from Vehicle Registration Tax (VRT) under TOR relief if you've owned and used it for at least six months before the move and bring it in within 12 months of moving. If you sell it within 12 months of registration, the VRT becomes payable. <a target="_blank" rel="noopener" href="https://www.revenue.ie/en/vrt/reliefs-and-exemptions/transfer-of-residence.aspx">Revenue's VRT relief page</a> lists the evidence it expects, such as the logbook, insurance and a ferry ticket.</p>
+<h3>Your driving licence</h3>
+<p>You can drive in Ireland on a UK licence while you're a visitor. Once you're resident, GOV.UK says you must exchange it for an Irish licence, and you'll need a check code from the DVLA to do that.</p>
+<h3>Your pets</h3>
+<p>Dogs, cats and ferrets need a microchip, a rabies vaccination, a 21-day wait after the first jab and an <a target="_blank" rel="noopener" href="https://www.gov.uk/taking-your-pet-abroad/travelling-to-an-eu-country-or-northern-ireland">animal health certificate</a> from your vet. The certificate is valid for 10 days for entry into the EU. A pet passport issued in Great Britain won't be accepted.</p>
+<p>Dogs going to Ireland also need a <a target="_blank" rel="noopener" href="https://www.gov.uk/taking-your-pet-abroad/tapeworm-treatment-for-dogs">tapeworm treatment</a> from a vet, recorded on the certificate. It must be given no less than 24 hours and no more than 5 days before you arrive.</p>
+<h2>Choosing How to Move Your Furniture to Ireland</h2>
+<p>There are three common ways to get your home across the Irish Sea.</p>
+<ul>
+<li><strong>Full load:</strong> A vehicle just for your belongings, collected and delivered on the dates you agree. Best for a whole home or a fixed start date.</li>
+<li><strong>Part load:</strong> Your goods share a vehicle with other people's. It suits smaller moves, but delivery works to a schedule.</li>
+<li><strong>Storage first:</strong> Your goods wait in the UK until your Irish home is ready, then travel as one load.</li>
+</ul>
+<p>Most moves go by road and ferry, on routes such as Holyhead to Dublin or Pembroke to Rosslare. The survey is what decides which option fits, because it shows the volume and the access at both ends.</p>
+<p>Take the Murphys, as an example. They're moving from a four-bedroom house in Acton to Dublin, but their purchase there won't close for two months. Rather than rent twice, they put the furniture into <a href="https://www.k1removals.com/removals/storage-services/">storage</a> in London and live in a furnished flat in Dublin. When the keys come through, one full load brings everything over, still inside the 12-month window for TOR relief.</p>
+<p><strong>Ready to compare your options?</strong> <a href="https://www.k1removals.com/contact/">Get a free quote</a> and we'll tell you which suits your move.</p>
+<h2>Moving to Ireland from the UK: A Checklist</h2>
+<h3>12 weeks before</h3>
+<ul>
+<li>Decide where you'll live and when your job or lease starts.</li>
+<li>Book a removals survey and get written quotes.</li>
+<li>Book the vet if you have pets, so the rabies jab and 21-day wait aren't rushed.</li>
+</ul>
+<h3>6 to 8 weeks before</h3>
+<ul>
+<li>Gather proof of your UK home and job, and your Irish lease or contract.</li>
+<li>Start your inventory and sort what goes, what's sold and what's stored.</li>
+<li>Tell your landlord or agree your sale date, and give notice on utilities.</li>
+</ul>
+<h3>2 to 4 weeks before</h3>
+<ul>
+<li>Email form C&amp;E 1076 (Rev 2) to Revenue at least two weeks before the goods arrive, with a PBN request if they travel by freight ferry.</li>
+<li>Arrange a London <a href="https://www.k1removals.com/blog/london-parking-suspension-notice-periods/">parking suspension</a> for collection day if you need one.</li>
+<li>Redirect your post and tell your bank, HMRC and your GP that you're leaving.</li>
+</ul>
+<h3>The last week</h3>
+<ul>
+<li>Get the animal health certificate within 10 days of travel, and the dog's tapeworm treatment 1 to 5 days before arrival.</li>
+<li>Keep passports, documents and medicines with you, not on the vehicle.</li>
+</ul>
+<p>For a fuller list for any country, see our <a href="https://www.k1removals.com/blog/moving-abroad-from-london-checklist/">moving abroad checklist</a>.</p>
+<h2>Your First Weeks After Moving to Ireland from the UK</h2>
+<p>Once you've arrived, a few things are worth doing early. You'll need a Personal Public Service (PPS) number for work, tax and public services. Open an Irish bank account, register with a GP and, if you're staying, start the swap of your driving licence. Keep the paperwork from your move, too, because the TOR conditions apply for 12 months.</p>
+<p>Moving to Ireland from the UK takes less admin than most moves abroad, but the customs step catches people out. Plan it with your removals company from the start and you won't have furniture waiting at a port.</p>
+<h2>Moving to Ireland from the UK: FAQs</h2>
+<h3>Do I need a visa to move to Ireland from the UK?</h3>
+<p>No. British citizens can live, work and study in Ireland without a visa or work permit under the Common Travel Area. Family members who aren't British or Irish citizens may need to apply.</p>
+<h3>Do I pay customs duty on my furniture when moving to Ireland?</h3>
+<p>Usually not, if you qualify for Transfer of Residence relief. You must have lived outside the EU for 12 months, owned the goods for six months and send form C&amp;E 1076 to Revenue before the goods arrive.</p>
+<h3>How far ahead should I plan a move to Ireland?</h3>
+<p>Start around three months out. That gives time for a survey, the pet rules and the customs form, which Revenue wants two weeks before your goods arrive.</p>
+<h3>Can I take my dog from England to Ireland?</h3>
+<p>Yes. Your dog needs a microchip, a rabies vaccination, a 21-day wait, an animal health certificate and a tapeworm treatment given 24 hours to 5 days before arrival.</p>
+<h3>Can I bring my UK car to Ireland?</h3>
+<p>Yes, but it must be registered in Ireland. You may not pay VRT if you've owned and used it for six months and bring it within 12 months of moving.</p>
+<h3>Can K1 Removals help me move to Ireland?</h3>
+<p>Yes. We arrange removals to Ireland from London and across the UK, from the free survey to delivery, working with a specialist UK to Ireland removals partner for the crossing. We'll explain the customs form and help with the inventory.</p>
+<h2>Get a Free Quote for Your Move to Ireland</h2>
+<p>Moving to Ireland from the UK comes down to three things: your right to live there, the customs form for your belongings and the rules for pets and cars. Get those in order, book your survey early and the rest falls into place.</p>
+<p>If you're moving to Ireland from the UK, tell us where you're going and we'll arrange a free survey and send a clear written quote. Call 0330 103 0041 or <a href="https://www.k1removals.com/contact/">get a free quote</a>. You can also read more about our <a href="https://www.k1removals.com/removals-london-to-ireland/">removals to Ireland</a> and our wider <a href="https://www.k1removals.com/areas-covered/international-removals/">international removals</a> service.</p>
